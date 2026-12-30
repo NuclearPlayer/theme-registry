@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "name": "39みく",
+  "author": "Beanie",
+  "description": "A vocaloid Miku inspired theme.",
+  "tags": [
+    "vocaloid",
+    "hatsune-miku",
+    "miku",
+    "anime",
+    "pastel",
+    "dual-theme"
+  ],
+  "palette": [
+    "#92d8e8",
+    "#3b9ae1",
+    "#f2d4dc",
+    "#1d2736"
+  ],
+  "vars": {
+    "background": "oklch(0.92 0.06 215 / 0.6)",
+    "background-gradient": "linear-gradient(180deg, oklch(0.88 0.09 210 / 0.42), oklch(0.90 0.03 15 / 0))",
+    "muted": "oklch(1 0 0 / 0.6)",
+    "wallpaper": "url('https://w.wallhaven.cc/full/2e/wallhaven-2e75qx.jpg')",
+    "card": "oklch(0.86 0.07 215)",
+    "popover": "oklch(0.88 0.06 225)",
+    "popover-gradient": "linear-gradient(180deg, oklch(0.95 0.04 210), oklch(0.85 0.07 225))",
+    "primary": "oklch(0.76 0.11 220)",
+    "input": "oklch(0.96 0.03 210)",
+    "seekbar-gradient": "linear-gradient(180deg, oklch(0.82 0.12 200), oklch(0.74 0.11 225))",
+    "border": "oklch(0.82 0.06 220)",
+    "border-width": "0px",
+    "shadow-x": "5px",
+    "shadow-y": "4px",
+    "shadow-color": "oklch(0 0 0 / 0.25)",
+    "overlay": "oklch(0 0 0 / 0.4)",
+    "accent-cyan": "oklch(0.84 0.09 205)",
+    "accent-purple": "oklch(0.78 0.09 265)",
+    "accent-red": "oklch(0.7327 0.2428 236.7)"
+  },
+  "dark": {
+    "wallpaper": "url('https://w.wallhaven.cc/full/ly/wallhaven-lyrlgl.jpg')",
+    "background": "oklch(0.18 0.03 245 / 0.745)",
+    "background-gradient": "linear-gradient(180deg, oklch(0.26 0.06 230 / 0.35), oklch(0.16 0.03 250 / 0))",
+    "foreground": "oklch(0.96 0.01 220)",
+    "card": "oklch(0.25 0.05 230)",
+    "popover": "oklch(0.22 0.05 225)",
+    "popover-gradient": "linear-gradient(180deg, oklch(0.24 0.06 215), oklch(0.20 0.04 235))",
+    "primary": "oklch(0.62 0.11 210)",
+    "muted": "oklch(0.27 0.02 240 / 0.6)",
+    "muted-foreground": "oklch(0.82 0.02 225)",
+    "muted-gradient": "linear-gradient(180deg, oklch(0.30 0.04 215 / 0.25), oklch(0.22 0.03 230 / 0.2))",
+    "input": "oklch(0.24 0.04 220 / 0.6)",
+    "seekbar-track-gradient": "linear-gradient(180deg, oklch(0.25 0.02 240), oklch(0.18 0.02 245))",
+    "border": "oklch(0.38 0.05 225)",
+    "border-width": "0px",
+    "ring": "oklch(0.68 0.10 205)",
+    "overlay": "oklch(0 0 0 / 0.55)",
+    "accent-red": "oklch(0.68 0.14 251.6)"
+  }
+}
